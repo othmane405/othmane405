@@ -32,3 +32,11 @@ Avec [Ayoub Lakssiri](https://github.com/ayoublakssiri5-cyber), j’ai développ
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=othmane405&amp;theme=tokyonight" alt="Activité GitHub d’Othmane Nejjari" />
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=othmane405&amp;theme=tokyonight" alt="Répartition des dépôts par langage principal" />
 </p>
+
+## Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/othmane-nejjari-24108327a"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:nejjariothmane9@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Gmail" /></a>
+</p>
