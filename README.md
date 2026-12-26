@@ -2,6 +2,14 @@
 
 Je suis élève ingénieur à l’**ENSA Fès**, spécialisé en **IA et confiance numérique**. Je développe des applications en Python et en Java. En IA, je m’intéresse à une question concrète : comment un assistant peut-il exploiter un document sans suivre les instructions malveillantes qu’il contient ?
 
+## Technologies
+
+| Domaine | Outils |
+| --- | --- |
+| Langages et données | ![Python, Java, JavaScript, C et MySQL](https://skillicons.dev/icons?i=python,java,js,c,mysql) |
+| IA et applications | ![PyTorch, scikit-learn, FastAPI, React et Kafka](https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,react,kafka) |
+| Environnement de développement | ![Git, Docker et Linux](https://skillicons.dev/icons?i=git,docker,linux) |
+
 ## Projet phare · [SentinelRAG AI](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai)
 
 Avec [Ayoub Lakssiri](https://github.com/ayoublakssiri5-cyber), j’ai développé et évalué un système de défense pour les assistants qui s’appuient sur une recherche documentaire (RAG).
@@ -17,3 +25,10 @@ Avec [Ayoub Lakssiri](https://github.com/ayoublakssiri5-cyber), j’ai développ
 | [TalentMatch](https://github.com/othmane405/odoo-talentmatch) | Comparer des CV dans un tableau de bord interactif | `Python` `Odoo` |
 | [Smart Parking](https://github.com/othmane405/smart-parking-iot) | Simuler un parking connecté et suivre l’occupation des places | `ESP32` `MicroPython` `MQTT` `Node-RED` |
 | [TechCatalog](https://github.com/othmane405/techcatalog-jee) | Gérer un inventaire de matériel informatique dans une application web MVC | `Java EE` `JSP` `JDBC` `MySQL` |
+
+## Statistiques GitHub
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=othmane405&amp;theme=tokyonight" alt="Activité GitHub d’Othmane Nejjari" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=othmane405&amp;theme=tokyonight" alt="Répartition des dépôts par langage principal" />
+</p>
