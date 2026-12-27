@@ -1,32 +1,41 @@
-![Othmane Nejjari — ENSA Fès · Intelligence artificielle et confiance numérique](./banniere.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./fes-dark.svg">
+  <img width="100%" src="./fes-light.svg" alt="Othmane Nejjari · ENSA Fès · IA et confiance numérique">
+</picture>
 
-Je suis élève ingénieur à l’**ENSA Fès**, spécialisé en **IA et confiance numérique**. Je développe des applications en Python et en Java. En IA, je m’intéresse à une question concrète : comment un assistant peut-il exploiter un document sans suivre les instructions malveillantes qu’il contient ?
+# Sécuriser les assistants IA
+
+Élève ingénieur à l’**ENSA Fès**, je développe des applications en Python et en Java. Je travaille sur la sécurité des assistants IA qui consultent des documents pour répondre à une question.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./test-dark.svg">
+  <img width="100%" src="./test-light.svg" alt="SentinelRAG AI · Injections directes réussies sur 12 scénarios, de 3 avant filtrage à 0 après filtrage">
+</picture>
+
+Avec [Ayoub Lakssiri](https://github.com/ayoublakssiri5-cyber), j’ai conçu **SentinelRAG AI** pour détecter les instructions malveillantes dans les questions et les documents. Sur les 12 scénarios testés, le filtrage a bloqué les trois attaques qui réussissaient auparavant. Le défi reste de limiter les fausses alertes sur les demandes légitimes.
+
+[**Code source ↗**](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai) · [**Voir les résultats** ↗](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai#résultats-clés)　·　[**Lancer la démo en local** ↗](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai#lancer-la-démonstration-web)
+
+## Autres projets
+
+**[TalentMatch ↗](https://github.com/othmane405/odoo-talentmatch)** · Python, Odoo  
+Un tableau de bord pour comparer plusieurs CV côte à côte et examiner les scores des candidats.
+
+**[Smart Parking ↗](https://github.com/othmane405/smart-parking-iot)** · ESP32, MicroPython, MQTT  
+Une simulation qui transmet l’état des places de parking à un tableau de bord Node-RED.
+
+**[TechCatalog ↗](https://github.com/othmane405/techcatalog-jee)** · Java EE, JDBC, MySQL  
+Une application web pour ajouter, modifier et retirer du matériel dans un inventaire informatique.
 
 ## Technologies
 
-| Domaine | Outils |
-| --- | --- |
-| Langages et données | ![Python, Java, JavaScript, C et MySQL](https://skillicons.dev/icons?i=python,java,js,c,mysql) |
-| IA et applications | ![PyTorch, scikit-learn, FastAPI, React et Kafka](https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,react,kafka) |
-| Environnement de développement | ![Git, Docker et Linux](https://skillicons.dev/icons?i=git,docker,linux) |
-
-## Projet phare · [SentinelRAG AI](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai)
-
-Avec [Ayoub Lakssiri](https://github.com/ayoublakssiri5-cyber), j’ai développé et évalué un système de défense pour les assistants qui s’appuient sur une recherche documentaire (RAG).
-
-> Sur **12 scénarios d’injection directe**, le nombre d’attaques réussies est passé de **3 à 0** avec le détecteur et le filtre documentaire. Le défi reste de limiter les fausses alertes sur les demandes légitimes.
-
-[**Voir les résultats** ↗](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai#résultats-clés)　·　[**Lancer la démo en local** ↗](https://github.com/ayoublakssiri5-cyber/sentinelrag-ai#lancer-la-démonstration-web)
-
-## Applications et objets connectés
-
-| Projet | Usage | Technologies |
-| --- | --- | --- |
-| [TalentMatch](https://github.com/othmane405/odoo-talentmatch) | Comparer des CV dans un tableau de bord interactif | `Python` `Odoo` |
-| [Smart Parking](https://github.com/othmane405/smart-parking-iot) | Simuler un parking connecté et suivre l’occupation des places | `ESP32` `MicroPython` `MQTT` `Node-RED` |
-| [TechCatalog](https://github.com/othmane405/techcatalog-jee) | Gérer un inventaire de matériel informatique dans une application web MVC | `Java EE` `JSP` `JDBC` `MySQL` |
+<p align="center">
+  <img width="47%" src="https://skillicons.dev/icons?i=python,java,js,c,mysql,pytorch,sklearn" alt="Python, Java, JavaScript, C, MySQL, PyTorch, scikit-learn">
+  <img width="40%" src="https://skillicons.dev/icons?i=fastapi,react,kafka,git,docker,linux" alt="FastAPI, React, Kafka, Git, Docker, Linux">
+</p>
 
 ## Statistiques GitHub
+
 
 <p align="center">
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=othmane405&amp;theme=tokyonight" alt="Activité GitHub d’Othmane Nejjari" />
